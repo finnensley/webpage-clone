@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { motion } from "framer-motion";
 
 /* props {course, description}*/
 
@@ -14,10 +15,14 @@ export const Lessons = ({ lessons }) => {
         LESSONS
       </button>
       {showLessons && ( // specific to React, using && means if showLessons is true (button is clicked) then render what is in ()
-        <div>
-          {lessons.map((lesson, idx) => (
+        <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1 }}
+        >
+          {lessons.map((lesson) => (
             <div
-              key={idx}
+              key={lesson.id}
               className="mb-2 ml-80 text-shadow-md bg-[#78716cc6]  backdrop-contrast-50 rounded-lg font-bold pr-[3px] pl-[3px]"
             >
               <p>
@@ -25,7 +30,7 @@ export const Lessons = ({ lessons }) => {
               </p>
             </div>
           ))}
-        </div>
+        </motion.div>
       )}
     </div>
   );

@@ -1,3 +1,4 @@
+@import "tailwindcss";
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -73,8 +74,6 @@ body {
   place-items: center;
   min-width: 320px; 
   min-height: 100vh;
-  /* background-color: #434239d4; */
-  /* background-color: rgb(87, 82, 70) */
-  background-color: #44403ccb;
-  /* background-color: #78716cc6 */
+  background-color: #44403ccb
+  /* @apply bg-stone-900; */
 }
